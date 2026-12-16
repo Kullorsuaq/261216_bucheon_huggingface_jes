@@ -109,7 +109,7 @@ flowchart TD
 
 | 첫 화면 | 에러 설명 화면 |
 |---|---|
-| ![첫 화면](images/start.png) | ![에러 설명 화면](images/description.png) |
+| ![첫 화면](images/start.PNG) | ![에러 설명 화면](images/description.PNG) |
 
 ## 사용 모델
 
